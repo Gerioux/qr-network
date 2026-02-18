@@ -1,0 +1,14 @@
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Système
+.DS_Store
+Thumbs.db
