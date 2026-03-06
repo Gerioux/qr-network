@@ -12,7 +12,9 @@ const generateQRCode = async (tableId, tableNumero) => {
   const fileName = `table_${tableNumero}.png`;
   const filePath = path.join(uploadsDir, fileName);
 
-const url = `http://192.168.1.106:3000/menu/table/${tableId}`;
+  // ✅ IP dynamique : change uniquement SERVER_IP dans le fichier .env
+  const serverIp = process.env.SERVER_IP || '192.168.11.206';
+  const url = `http://${serverIp}:3000/table/${tableId}`;
 
   await QRCode.toFile(filePath, url, {
     color: { dark: '#000000', light: '#ffffff' },
